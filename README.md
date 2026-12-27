@@ -1,4 +1,6 @@
-# Daimi Java 21 backend
+# WebDaimi
+
+## Daimi Java 21 backend
 
 This is a separate Spring Boot service. The Node.js `server.js`, `package.json`, and all Netlify functions remain in place. Keep the Node service serving production traffic until the Java build and endpoint-by-endpoint compatibility checks pass.
 
